@@ -299,6 +299,20 @@ section{padding:26px 20px 4px}
 }
 .review-more svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
+/* ---------- Guides ---------- */
+.guide-list{display:flex;flex-direction:column;gap:16px;list-style:none;margin:0;padding:0}
+.guide{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--paper)}
+.guide-link{display:block;position:relative}
+.guide-link img{width:100%;height:auto}
+.guide-cap{
+  display:flex;align-items:center;justify-content:center;gap:6px;
+  padding:11px 14px;border-top:1px solid var(--line);
+  font-size:12.5px;color:var(--muted);text-align:center;
+  background:var(--paper);
+}
+.guide-cap svg{flex:0 0 14px;width:14px;height:14px;stroke:var(--plum);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.guide-cap b{color:var(--plum-deep);font-weight:700}
+
 /* ---------- Location ---------- */
 .place-photo{margin:0 0 12px}
 .place-photo img{width:100%;height:auto;border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow)}
@@ -614,6 +628,40 @@ footer{
       네이버 플레이스에서 후기 더 보기
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
     </a>
+  </section>
+
+  <!-- ============ GUIDES ============ -->
+  <section id="guides" aria-labelledby="guides-title">
+    <div class="sec-head">
+      <p class="sec-eyebrow">GUIDE</p>
+      <h2 class="sec-title" id="guides-title">리터치 · 시술 후 주의사항</h2>
+      <p class="sec-sub">이미지를 탭하면 크게 볼 수 있어요</p>
+    </div>
+
+    <ul class="guide-list">
+      <li>
+        <figure class="guide">
+          <a class="guide-link" href="assets/retouch-guide.jpg" target="_blank" rel="noopener" aria-label="미호뷰티 리터치 안내 이미지 크게 보기">
+            <img src="assets/retouch-guide.jpg" alt="미호뷰티 리터치 안내 - 8주(2달) 이내 무료, 8주 이후~3개월 이내 추가금 5만원" loading="lazy" width="1086" height="1448">
+          </a>
+          <figcaption class="guide-cap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+            <span><b>리터치 안내</b> · 탭해서 크게 보기</span>
+          </figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure class="guide">
+          <a class="guide-link" href="assets/aftercare-guide.jpg" target="_blank" rel="noopener" aria-label="미호뷰티 시술 후 주의사항 이미지 크게 보기">
+            <img src="assets/aftercare-guide.jpg" alt="미호뷰티 시술 후 주의사항 - 당일 세안 금지, 탈각 3~7일, 재생크림, 운동·사우나 3일 금지" loading="lazy" width="1086" height="1448">
+          </a>
+          <figcaption class="guide-cap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+            <span><b>시술 후 주의사항</b> · 탭해서 크게 보기</span>
+          </figcaption>
+        </figure>
+      </li>
+    </ul>
   </section>
 
   <!-- ============ LOCATION ============ -->
